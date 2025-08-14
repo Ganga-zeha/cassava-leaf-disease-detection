@@ -24,3 +24,16 @@ This project applies **image classification** techniques to help detect plant di
 ---
 
 ## 📂 Repository Structure
+
+
+---
+
+## 📊 Sample Results
+*(Add accuracy/loss plots or sample predictions here)*  
+![Sample Output](./assets/sample-prediction.png)
+
+---
+
+## 📜 License
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
